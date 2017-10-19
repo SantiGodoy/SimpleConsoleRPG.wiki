@@ -1,4 +1,4 @@
-[[Miembros|Miembros]]
+[[Miembros|Miembro]]
 l
 
 l
@@ -37,4 +37,4 @@ ll
 l
 
 l
-# Miembros
+# Miembro

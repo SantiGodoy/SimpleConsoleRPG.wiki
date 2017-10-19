@@ -1,1 +1,1 @@
-Welcome to the ProyectoDSS wiki!
+Bienvenido a la wiki de ProyectoDSS!

@@ -1,3 +1,3 @@
 # Especificación
 
-+ [Miembros]
++ [Miembros](https://github.com/SantiGodoy/ProyectoDSS/wiki/Miembros)

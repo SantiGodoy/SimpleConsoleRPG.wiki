@@ -1,3 +1,6 @@
 # Especificación
 
-+ Miembros
+# Miembros
++ José Correro Barquín
++ José Antonio García Velatta
++ Santiago Godoy Poce

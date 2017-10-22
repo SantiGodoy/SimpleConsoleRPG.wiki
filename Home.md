@@ -1,4 +1,8 @@
-Hi! This is the Wiki of our RPG project for the subject "Diseño de Sistemas Software"
+Hi! This is the Wiki of our RPG project for the subject "Diseño de Sistemas Software".
+
+In this project we want to learn how to design correctly a complete Software System putting into practice everything that we are going to learn in the subject.
+
+WARNING!: This project will be constantly changing as we apply new design patterns among other things.
 
 Developers:
 * Santiago Godoy Poce| https://github.com/SantiGodoy

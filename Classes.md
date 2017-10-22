@@ -1,1 +1,1 @@
-# Classes
+Description of each class involved in the video game

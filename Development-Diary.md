@@ -20,7 +20,7 @@ Our game will be an RPG and will be based on different existing games such as Fi
 12. The main character can equip weapons and armor, with their statistics and requirements to be equipped.
 13. Each weapon has its own special ability, which can be used by the main character consuming ability points (mana).
 14. Consumables can reestablish health and/or ability points (mana).
-# Week 2| 26th-2nd November 2017 
-# Week 3| 2nd-9th November 2017 
 ### What are we going to do next week?
 Well, we will try to change some features of the game, adding some new ones or removing others. Also, we want to apply, the SOLID principles (SRP, OCP, LSP, ISP, DIP) in order to improve our design.
+# Week 2| 26th-2nd November 2017 
+# Week 3| 2nd-9th November 2017 

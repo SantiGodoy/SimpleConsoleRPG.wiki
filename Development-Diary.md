@@ -24,10 +24,26 @@ Our game will be an RPG and will be based on different existing games such as Fi
 Well, we will try to change some features of the game, adding some new ones or removing others. Also, we want to apply, the SOLID principles (SRP, OCP, LSP, ISP, DIP) in order to improve our design.
 # Week 2| 26th-2nd November 2017 
 ### Applying SOLID principles
-* **SRP (_Single Responsibility Principle_):** to satisfy this principle, we have to check is all of our classes have one reason to change (one resposibility each class).
-* **OCP (_Open/Closed Principle_):** > software entities … should be open for extension, but closed for modification.
-* **OCP (_Interface Segregation Principle_):** 
-* **DIP (_Dependency Inversion Principle_):** 
+* **SRP (_Single Responsibility Principle_)** 
+> A class should have onlye one reason to change
+>
+> -- <cite>Uncle Bob Martin</cite>
+* **OCP (_Open/Closed Principle_)**
+> Software entities should be open for extension, but closed for modification.
+>
+> -- <cite>Bertrand Meyer</cite>
+* **LSP (_Liskov Substitution Principle_)**
+> Objects in a program should be replaceable with instances of their subtypes without altering the correctness of that program.
+>
+> -- <cite>Barbara Liskov</cite> 
+* **ISP (_Interface Segregation Principle_)**
+> Many client-specific interfaces are better than one general-purpose interface..
+>
+> -- <cite>Robert C. Martin</cite> 
+* **DIP (_Dependency Inversion Principle_)**
+> Depend on abstractions.
+>
+> -- <cite>Robert C. Martin</cite>  
 # Week 3| 2nd-9th November 2017
 # Week 4| 9th-16th November 2017
 # Week 5| 16th-23rd November 2017 

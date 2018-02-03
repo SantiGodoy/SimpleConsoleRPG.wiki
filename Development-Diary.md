@@ -57,6 +57,13 @@ Well, we will try to change some features of the game, adding some new ones or r
 12. The level increases obtaining experience points from enemies defeated
 13. Player stats can be also leveled with these experience points
  
-# Week 3| 2nd-9th November 2017
-# Week 4| 9th-16th November 2017
-# Week 5| 16th-23rd November 2017 
+# Week 3| 16th-23rd November 2017
+# Week 4| 23rd-30th November 2017
+# Week 5| 30th-7th December 2017
+# Week 6| 7th-14th December 2017
+# Week 7| 14th-21st December 2017
+# Week 8| 28th-4th January 2018
+# Week 9| 4th-11st January 2018
+# Week 10| 11st-18th January 2018
+# Week 11| 18th-25th January 2018
+# Week 12| 1st-8th February 2018

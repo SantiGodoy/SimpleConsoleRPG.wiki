@@ -71,8 +71,12 @@ There will be two printing options, one with the standard terminal coloring, and
 ### Generating the classes
 We have used a java extension for StarUML to generate all the .java files of our project from the UML diagram in a simple and quick way, since it also generates the prototypes of all the methods that we have defined in the diagram.
 ### Structuring the project
+We can use external libraries in the future and we want to compile and execute our project in a simple way, so we are going to use the Maven Framework.
 
- 
+Maven generates a package structure with a pom.xml file that allows us to add dependencies to external libraries or plugins easily.
+
+### Injecting dependencies
+
 # Week 8| 28th-4th January 2018
 # Week 9| 4th-11st January 2018
 # Week 10| 11st-18th January 2018

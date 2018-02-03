@@ -22,7 +22,7 @@ Well, we will try to change some features of the game, adding some new ones or r
 # Week 2| 26th-2nd November 2017 
 ### Applying SOLID principles
 * **SRP (_Single Responsibility Principle_)** 
-> A class should have onlye one reason to change
+> A class should have only one reason to change
 >
 > -- <cite>Uncle Bob Martin</cite>
 * **OCP (_Open/Closed Principle_)**
@@ -40,7 +40,23 @@ Well, we will try to change some features of the game, adding some new ones or r
 * **DIP (_Dependency Inversion Principle_)**
 > Depend on abstractions.
 >
-> -- <cite>Robert C. Martin</cite>  
+> -- <cite>Robert C. Martin</cite>
+
+### Game rules Version 1.1
+1. The map is composed by zones
+2. Each zone is composed by 'minizones'
+3. The player can travel to an adjacent zone or minizone
+4. There is a posibility that an enemy spawn in a minizone and a combat against him is established
+5. The goal of each zone is to reach its final minizone, where a special enemy (boss) is waiting
+6. If we defeat the boss we can travel to an adjacent zone
+7. The difficulty level of each zone increases with its distance to the initial one
+8. The game ends when the player reaches the final zone and defeats the final boss
+9. There are multiple ways to get into the final zone
+10. Removed from the game the weapons and armor use requirements, so the character can equip any equipable item
+11. The character can get abilities when he reaches certain levels
+12. The level increases obtaining experience points from enemies defeated
+13. Player stats can be also leveled with these experience points
+ 
 # Week 3| 2nd-9th November 2017
 # Week 4| 9th-16th November 2017
 # Week 5| 16th-23rd November 2017 

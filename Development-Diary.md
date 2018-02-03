@@ -68,6 +68,11 @@ We want to give more flexibility to the usage of these classes, so we're going t
 
 There will be two printing options, one with the standard terminal coloring, and another with a colored terminal. This needs to have an abstract class that implements the outputs methods that will always be in the standard coloring and then two subclasses that implement the methods that will vary from one output to another, so we will apply the template method pattern here.
 # Week 7| 14th-21st December 2017
+### Generating the classes
+We have used a java extension for StarUML to generate all the .java files of our project from the UML diagram in a simple and quick way, since it also generates the prototypes of all the methods that we have defined in the diagram.
+### Structuring the project
+
+ 
 # Week 8| 28th-4th January 2018
 # Week 9| 4th-11st January 2018
 # Week 10| 11st-18th January 2018

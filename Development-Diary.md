@@ -61,6 +61,7 @@ Well, we will try to change some features of the game, adding some new ones or r
 # Week 4| 23rd-30th November 2017
 # Week 5| 30th-7th December 2017
 # Week 6| 7th-14th December 2017
+In order to reduce the 
 # Week 7| 14th-21st December 2017
 # Week 8| 28th-4th January 2018
 # Week 9| 4th-11st January 2018

@@ -42,7 +42,7 @@ Well, we will try to change some features of the game, adding some new ones or r
 ### Output and Input classes
 In order to reduce the coupling and increase the cohesion of most classes, we're going to create input and output classes that will contain all the printing and input methods.
 
-We want to give more flexibility to the usage of these classes, so we're going to use the handler pattern because in that way the game just asks for a print or input request to the handler class regardless of what type of concrete handler it is (passes the responsibility through the subclasses until any of them can responds to that request). This is necessary in case we want in the future to have a graphical interface for example or another way to read the data.
+We want to give more flexibility to the usage of these classes, so we're going to use the strategy pattern because in that way, if we want to add another input or output, we have just to create another class and pass an instance of this class to the context class constructor. This is necessary in case we want in the future to have a graphical interface for example or another way to read the data.
 
 There will be two printing options, one with the standard terminal coloring, and another with a colored terminal. This needs to have an abstract class that implements the outputs methods that will always be in the standard coloring and then two subclasses that implement the methods that will vary from one output to another, so we will apply the template method pattern here.
 # Week 7| 14th-21st December 2017

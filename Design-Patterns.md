@@ -24,3 +24,6 @@ We have used the InputManager and OutputManager as Context classes, the InputHan
 If we want to use other input or output we just have to create another concrete strategy and pass it to the context class constructor.
 ### Template Method
 ![](https://raw.githubusercontent.com/SantiGodoy/ProyectoDSS/master/diagram/ConsoleOutputTemplateMethod.png)
+
+We wanted to have two different ways to print text through the terminal: colored and the standard terminal output.
+In order to add this functionality, we created two classes, but these two classes have methods with the same code (same colors), so we factorized these methods into a class called ConsoleOutput and we let the methods with different algorithms in the two specialized classes (ColoredConsoleOutput and StandardConsoleOutput).

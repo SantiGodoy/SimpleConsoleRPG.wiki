@@ -58,5 +58,12 @@ We're going to use the Spring Framework to inject the dependencencies and satisf
 # Week 8| 28th-4th January 2018
 # Week 9| 4th-11st January 2018
 # Week 10| 11st-18th January 2018
+We have finished the XML file with all the dependencies that we're going to use in the game and we have fixed all the errors produced by Spring and Maven compilation.
+
+To load the Spring XML file using a bean factory, we have created a finished the Loader class. Although, we can't save the current game in a XML file because we are using a deprecated way to inject the dependencies.
+
+Using DOM Parser, it generates a new XML file with the updated data, but DOM Parser adds the autowire tags from the new spring annotationsm so we can't load the game again from this new file. We don't now how to fix this problem, there is no way to create a custom XML format in a simple way with DOM Parser.  
 # Week 11| 18th-25th January 2018
+Created DecisionEngine in order to start the game and manage the game control flow.
+Removed the World, Minizone and Zone objects from the Map classes to remove dependencies, we will use now only the id values.
 # Week 12| 1st-8th February 2018

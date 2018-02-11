@@ -16,5 +16,9 @@ We adapted some inputs methods in the EventParameter class to obey the law of De
 ### Strategy
 ![](https://raw.githubusercontent.com/SantiGodoy/ProyectoDSS/master/diagram/InputStrategy.png)
 ![](https://raw.githubusercontent.com/SantiGodoy/ProyectoDSS/master/diagram/OutputStrategy.png)
+
+Using this pattern allows us to have more than one output or input being able to change them in an flexible and easy way.
+We have used the InputManager and OutputManager as Context classes, the InputHandler and OutputHandler as Strategy classes and the ConsoleInput and ConsoleOutput as concrete strategies.
+If we want to use other input or output we just have to create another concrete strategy and pass it to the context class constructor.
 ### Template Method
 ![](https://raw.githubusercontent.com/SantiGodoy/ProyectoDSS/master/diagram/ConsoleOutputTemplateMethod.png)

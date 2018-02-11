@@ -4,11 +4,11 @@
 >
 > -- <cite>Uncle Bob Martin</cite>
 
-* Inventory: creating InventoryManager we decoupling the Inventory class from methods related to the interaction player-items.
+- Inventory: creating InventoryManager we decoupling the Inventory class from methods related to the interaction player-items.
 
-* Output and input: creating these two packages, we encapsulate the printing methods, decoupling almost every class in our project. 
+- Output and input: creating these two packages, we encapsulate the printing methods, decoupling almost every class in our project. 
 
-* Character: we decoupled the Character class factorizing his stats into the CharacterStats class.
+- Character: we decoupled the Character class factorizing his stats into the CharacterStats class.
 
 * **OCP (_Open/Closed Principle_)**
 > Software entities should be open for extension, but closed for modification.

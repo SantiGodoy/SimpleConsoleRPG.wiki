@@ -1,6 +1,8 @@
 ## Creational patterns
 ### Singleton
 ![](https://raw.githubusercontent.com/SantiGodoy/ProyectoDSS/master/diagram/InventoryManagerSingleton.png)
+
+We just needed an instance of the inventory manager, but, mostly, to access to it from inventory event. With singleton pattern, we have a global access to the manager, not having to pass a reference of it as parameter to every event (see EventParameter).
 ### Abstract Factory
 ![](http://www.posterotech.com/images/icon8.jpg)
 
@@ -9,6 +11,8 @@ Because we have used Spring to inject all the dependencies, we have made use of 
 ### Decorator
 ![](https://raw.githubusercontent.com/SantiGodoy/ProyectoDSS/master/diagram/ArmorRuneCombatItemDecorator.png)
 ![](https://raw.githubusercontent.com/SantiGodoy/ProyectoDSS/master/diagram/WeaponRuneCombatItemDecorator.png)
+
+In order to have runes with different functionalities, but always a default functionality, we used a decorator pattern. In this way, we avoid having to create lots of subclasses that combine all of these functionalities.
 ### Adapter
 ![](https://raw.githubusercontent.com/SantiGodoy/ProyectoDSS/master/diagram/EventParameterAdapter.png)
 

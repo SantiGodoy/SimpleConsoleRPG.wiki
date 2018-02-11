@@ -67,3 +67,9 @@ Using DOM Parser, it generates a new XML file with the updated data, but DOM Par
 Created DecisionEngine in order to start the game and manage the game control flow.
 Removed the World, Minizone and Zone objects from the Map classes to remove dependencies, we will use now only the id values.
 # Week 12| 1st-8th February 2018
+## Command Pattern
+We have presented the project to our teachers and they gave us an advice, we can improve our code decoupling the Output classes using the command pattern.
+We can create a lot of commands and associate them a string with the message in a hash table.
+This allows us to manage the commands easily, but i don't think we have time to implement it with the exams.
+
+We'll see...

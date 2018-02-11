@@ -1,0 +1,1 @@
+### Which design patterns have we used?

@@ -2,7 +2,7 @@
 ### Singleton
 ![](https://raw.githubusercontent.com/SantiGodoy/ProyectoDSS/master/diagram/InventoryManagerSingleton.png)
 ### Abstract Factory
-
+Because we have used Spring to inject all the dependencies, we have made use of an abstract factory since the classes don't worry about create instances. We create the instances in a xml file and then we inject them using the BeanFactory class. 
 ## Structural patterns
 ### Decorator
 ![](https://raw.githubusercontent.com/SantiGodoy/ProyectoDSS/master/diagram/ArmorRuneCombatItemDecorator.png)

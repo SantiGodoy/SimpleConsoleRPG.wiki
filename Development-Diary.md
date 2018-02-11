@@ -36,9 +36,25 @@ Well, we will try to change some features of the game, adding some new ones or r
 13. Player stats can be also leveled with these experience points
  
 # Week 3| 16th-23rd November 2017
+We have decided the console interface design.
+While the player is in the map, it will show the place where he is and the list of the events (actions) that are availables in that place.
+We have decided some of these events.
+An event that allows the player to see his items and use them.
+The player can travel between minizones in a same zone, get out of that zone and get in the world map to travel to another zones, and get in a zone to travel between their minizones. So, we have events to exit to worldmap, enter in a zone, travel between minizones and travel between zones.
+An event to combat against an enemy in a minizone, if there are any.
+An event to see a message own of a minizone, as a tutorial message, a description of the environment, etc...
+An event Shop that allows the player to buy or sell items.
+
 # Week 4| 23rd-30th November 2017
+We want to implement a system that allows to improve equipable items (weapons and armors) adding them runes. These runes add efects to the equipables. We want to implement this with a composite or a decorator pattern. We don’t know what is the correct pattern, so we will ask in class.
+
 # Week 5| 30th-7th December 2017
+The correct pattern seems to be the decorator, according to our teacher.
+An equipable has a default functionality and adding it a rune, it receives an extra functionality.
+We had made two types of enemies: minions and bosses. The difference between then was that bosses droped items, but we will change this. We will use the state pattern to change the behaviour of the bosses while the combat course.
+
 # Week 6| 7th-14th December 2017
+
 ### Output and Input classes
 In order to reduce the coupling and increase the cohesion of most classes, we're going to create input and output classes that will contain all the printing and input methods.
 
@@ -54,10 +70,19 @@ We can use external libraries in the future and we want to compile and execute o
 Maven generates a package structure with a pom.xml file that allows us to add dependencies to external libraries or plugins easily.
 
 ### Injecting dependencies
-We're going to use the Spring Framework to inject the dependencencies and satisfy the DIP. In this case we're not going to use Spring annotations, we will use the BeanFactory class. 
+We're going to use the Spring Framework to inject the dependencencies and satisfy the DIP. In this case we're not going to use Spring annotations, we will use the BeanFactory class.
+ 
 # Week 8| 28th-4th January 2018
+We have decided to move the equipable decorator to the runes. In this way, player will be able to remove runes added to an equipable. Runes will have a default functionality and will be able to be decorated to get an extra functionality.
+
 # Week 9| 4th-11st January 2018
+We have separated the stats of the character in a different class, named CharacterStats.
+We need some methods to equip equipables, get concrete items, add runes to equipables, etc.
+We have thinked about put these methods in the class Inventory or make a new class that contains them. We will ask this to our teacher.
+
 # Week 10| 11st-18th January 2018
+We will implement an inventory manager that will have the methods to equip, discard, add runes to equipables, get sets of concrete types of items, etc. This manager will be implemented as a singleton, in order to have an unique instance of it, accessible from any place in the code.
+
 We have finished the XML file with all the dependencies that we're going to use in the game and we have fixed all the errors produced by Spring and Maven compilation.
 
 To load the Spring XML file using a bean factory, we have created a finished the Loader class. Although, we can't save the current game in a XML file because we are using a deprecated way to inject the dependencies.

@@ -10,6 +10,8 @@
 
 **Character:** we decoupled the Character class factorizing his stats into the CharacterStats class.
 
+We decoupled all the classes using Spring since we create the instances externally and inject them, the creational responsibility is passed to Spring. 
+
 ***
 
 * **OCP (_Open/Closed Principle_)**
@@ -35,7 +37,7 @@ We created the EventParameter to obey this principle in the event package, we ca
 >
 > -- <cite>Robert C. Martin</cite>
 
-We can only use this principle in the output and input interfaces 
+We can only obey this principle in the output and input interfaces, we specialized the interfaces into specific classes but we could segregate the OutputHandler interface or use the command pattern.
 
 ***
 
@@ -43,3 +45,5 @@ We can only use this principle in the output and input interfaces
 > Depend on abstractions.
 >
 > -- <cite>Robert C. Martin</cite>
+
+We used this principle wherever we can to depend on interfaces or abstract classes and we used dependency injection to invert the dependencies to create intances.

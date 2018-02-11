@@ -46,4 +46,4 @@ We can only obey this principle in the output and input interfaces, we specializ
 >
 > -- <cite>Robert C. Martin</cite>
 
-We used this principle wherever we can to depend on interfaces or abstract classes and we used dependency injection to invert the dependencies to create intances.
+We used this principle wherever we can to depend on interfaces or abstract classes and we used dependency injection to invert the dependencies when creating intances.

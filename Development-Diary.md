@@ -54,7 +54,7 @@ We can use external libraries in the future and we want to compile and execute o
 Maven generates a package structure with a pom.xml file that allows us to add dependencies to external libraries or plugins easily.
 
 ### Injecting dependencies
-
+We're going to use the Spring Framework to inject the dependencencies and satisfy the DIP. In this case we're not going to use Spring annotations, we will use the BeanFactory class. 
 # Week 8| 28th-4th January 2018
 # Week 9| 4th-11st January 2018
 # Week 10| 11st-18th January 2018

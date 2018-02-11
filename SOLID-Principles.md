@@ -14,14 +14,23 @@
 > Software entities should be open for extension, but closed for modification.
 >
 > -- <cite>Bertrand Meyer</cite>
+
+We created abstract classes as Character, Event, Ability or Item and specialized them into other classes simply to obey this principle, we can add characters, events, abilities or items whenever and wherever we want without afecting the other classes.
+
 * **LSP (_Liskov Substitution Principle_)**
 > Objects in a program should be replaceable with instances of their subtypes without altering the correctness of that program.
 >
-> -- <cite>Barbara Liskov</cite> 
+> -- <cite>Barbara Liskov</cite>
+
+We created the EventParameter to obey this principle in the event package, we can use each of the events as a Event object and the same for the items since the run method receive a CharacterStats object.
+
 * **ISP (_Interface Segregation Principle_)**
 > Many client-specific interfaces are better than one general-purpose interface..
 >
-> -- <cite>Robert C. Martin</cite> 
+> -- <cite>Robert C. Martin</cite>
+
+We can only use this principle in the output and input interfaces 
+
 * **DIP (_Dependency Inversion Principle_)**
 > Depend on abstractions.
 >

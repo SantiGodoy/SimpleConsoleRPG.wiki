@@ -1,7 +1,7 @@
 # Week 1| 19th-26th October 2017
 In this week, we will propose a generalized view of the game, the genre and the most basic classes of our game (character, types of characters, items, map, etc.).
 ### What is our game going to be about?
-Our game will be an RPG and will be based on different existing games such as Final Fantasy Legend for Game Boy.
+Our game will be an RPG and will be based on different existing games such as Final Fantasy Tactics for Game Boy.
 ### Game rules Version 1.0
 1. The player creates a new character, choosing his gender and giving it a name, finally, the player can start the game in an initial zone.
 2. The playing field is a board with several zones.
